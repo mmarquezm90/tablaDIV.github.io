@@ -1,0 +1,65 @@
+.horari{
+  display: grid;
+  grid-template-columns: 100px repeat(5, 1fr);
+  border: 1px solid black;
+  text-align: center;
+}
+
+.tabla{
+display: flex;
+justify-content: center;
+align-items: center;    
+text-align: center;
+border: 1px solid #000;
+padding: 25px;
+}
+
+.dias{
+  font-weight: bold;
+  background-color: #eee;
+}
+
+.colspan5{
+grid-column: span 5;
+}
+
+.rowspan2{
+grid-row: span 2;
+}
+
+.securetat{
+background-color: #b47d7d;
+}
+
+.programacio{
+background-color: #e9f08c;
+}
+
+.webs{
+background-color: #97b7e7;
+}
+
+.xarxes{
+background-color: #a9f1b9;
+}
+
+.pati{
+background-color: #eee;
+font-weight: bold;
+}
+
+.sistemas{
+background-color: #ca9df5;
+}
+
+.ipo{
+background-color: #fac181;
+}
+
+.sostenibilitat{
+background-color: #997154;
+}
+
+.projecte{
+background-color: #cdddf571;
+}
